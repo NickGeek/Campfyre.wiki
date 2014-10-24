@@ -15,9 +15,4 @@ table "comments":
 If you wish to test any hashtag related features on the main website use #bonfyre, which will not show up on the front page
 
 ### Android
-There are three projects:
-* Campfyre
-* Campfyre Stable
-* Campfyre Beta
-
-The Campfyre Stable/Beta projects are just shells that use the Campfyre project as a library. Campfyre depends on [the FloatingActionButton library](https://github.com/FaizMalkani/FloatingActionButton).
+Campfyre depends on [the FloatingActionButton library](https://github.com/FaizMalkani/FloatingActionButton).
