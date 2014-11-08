@@ -1,1 +1,1 @@
-Welcome to the Campfyre wiki!
+[Instructions for building Campfyre](https://github.com/NickGeek/Campfyre/wiki/Building-Campfyre)
