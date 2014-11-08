@@ -4,7 +4,7 @@ _Note: Campfyre v3 is currently only in the 'development' branch_
 #### Client
 Start a webserver in the 'web' directory of the repo. If you have Python 3 installed this can be done with: `python3 -m http.server`
 
-You'll also need to open web/js/campfyre.js and change line 7 from `var ws = io('ws://'+window.location.hostname+':3973');` to `var ws = io('ws://campfyre.org:3973');` if you aren't running your own server. 
+You'll also need to open web/js/campfyre.js and change line 7 from `var ws = io('ws://'+window.location.hostname+':3973');` to `var ws = io('ws://campfyre.org:3973');` if you aren't running your own server. If you do make a change to that line make sure to put it back to the original before submitting a pull request.
 #### Server
 You will need two things:
 * Node.js
