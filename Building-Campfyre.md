@@ -1,5 +1,5 @@
 To test Campfyre you will need to have the following environment:
-### Campfyre v3 Web Client + Server
+### Campfyre Web Client + Server
 #### Client
 Start a webserver in the 'web' directory of the repo. If you have Python 3 installed this can be done with: `python3 -m http.server`
 
