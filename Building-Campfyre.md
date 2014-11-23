@@ -28,4 +28,4 @@ To install and start the server navigate to the 'apiV3' folder in the repo and r
 If you want to have email subscriptions running, put the password to your email server as the fourth argument and change the transporter object to contain the details for your server. If you change the transporter object make sure to put it back to normal before doing a pull request.
 
 ### Android
-Campfyre depends on [the FloatingActionButton library](https://github.com/FaizMalkani/FloatingActionButton).
+Import the Campfyre folder inside the android directory into Android Studio, then gradle sync to download dependencies.
