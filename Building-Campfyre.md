@@ -29,18 +29,3 @@ If you want to have email subscriptions running, put the password to your email 
 
 ### Android
 Campfyre depends on [the FloatingActionButton library](https://github.com/FaizMalkani/FloatingActionButton).
-
-### Campfyre v1/v2
-You will need PHP with MySQL installed.
-
-Use the following table structure in your database:
-
-table "posts":
-
-![](http://i.imgur.com/mTxwGAO.png)
-
-table "comments":
-
-![](http://i.imgur.com/ShPl1vf.png)
-
-If you wish to test any hashtag related features on the main website use #bonfyre, which will not show up on the front page
