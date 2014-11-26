@@ -14,7 +14,7 @@ Use the following table structure in your database:
 
 table "posts":
 
-![](http://i.imgur.com/mTxwGAO.png)
+![](http://i.imgur.com/vlXwsFY.png)
 
 table "comments":
 
