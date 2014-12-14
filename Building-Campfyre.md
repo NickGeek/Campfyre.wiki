@@ -18,7 +18,7 @@ table "posts":
 
 table "comments":
 
-![](http://i.imgur.com/ShPl1vf.png)
+![](http://i.imgur.com/qxCLjqu.png)
 
 You will also need at least three entries in your posts table to run the server.
 
