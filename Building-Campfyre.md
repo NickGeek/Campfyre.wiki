@@ -22,7 +22,7 @@ table "comments":
 
 You will also need at least three entries in your posts table to run the server.
 
-To install and start the server navigate to the 'apiV3' folder in the repo and run `npm install` in the folder, once that is done run `nodejs index.js databaseName databaseUsername databasePassword` (replacing the arguments with what you set up earlier).
+To install and start the server navigate to the 'apiV3' folder in the repo and run `npm install` in the folder, once that is done run `nodejs index.js databaseName databaseUsername databasePassword salt` (replacing the arguments with what you set up earlier, and the salt with a random string of your choosing).
 
 
 If you want to have email subscriptions running, put the password to your email server as the fourth argument and change the transporter object to contain the details for your server. If you change the transporter object make sure to put it back to normal before doing a pull request.
